@@ -9,11 +9,14 @@
 </head>
 
 <body>
+    
     <article class="article">
         <div>
             <button class="restart btn">Restart</button>
             <button class="start btn">New Game</button>
         </div>
+        <div class="screen">Let's have some Fun:)</div>
+        
         <div class="container">
             <div class="cell" id="cell0"></div>
             <div class="cell" id="cell1"></div>
@@ -25,32 +28,35 @@
             <div class="cell" id="cell7"></div>
             <div class="cell" id="cell8"></div>
         </div>
-        <!-- <div>
+
+        <div class="scoreboard">
+        
             <div>
-                <p class="p1_score"></p>
-                <p class="p1_name"></p>
+                <p class="p1_score">0</p>
+                <p class="p1_name">Hello</p>
             </div>
             <div>
-                <p class="p1_score"></p>
-                <p class="p1_name"></p>
+                <p class="p2_score">0</p>
+                <p class="p2_name">Hey</p>
             </div>
         </div>
-        <dialog>
-            <form>
+        <dialog id="myDialog">
+            <form id="myForm">
                 <div>
-                    <label for="p1">Player1 name(X):</label>
-                    <input id="p1" type="text" name="player1">
+                    <label for="player1">Player1 name(X):</label>
+                    <input type="text" id="player1"  name="player1" required>
                 </div>
                 <div>
-                    </ <label for="p2">Player2 name(O):</label>
-                    <input id="p2" type="text" name="player2">
+                    </ <label for="player2">Player2 name(O):</label>
+                    <input type="text" id="player2" name="player2" required>
                 </div>
                 <div>
-                <button type="reset">Cancel</button>
+                <button class="cancel" type="reset">Cancel</button>
                 <button type="submit">Ok</button>
                 </div>
             </form>
-        </dialog> -->
+        </dialog>
+        
     </article>
     <script src="main.js"></script>
 </body>
