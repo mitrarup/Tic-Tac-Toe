@@ -9,7 +9,9 @@
 </head>
 
 <body>
-    
+    <header>
+        <div>Tic Tac Toe</div>
+    </header>
     <article class="article">
         <div>
             <button class="restart btn">Restart</button>
@@ -33,26 +35,27 @@
         
             <div>
                 <p class="p1_score">0</p>
-                <p class="p1_name">Hello</p>
+                <p class="p1_name">PLAYER 'X'</p>
             </div>
             <div>
                 <p class="p2_score">0</p>
-                <p class="p2_name">Hey</p>
+                <p class="p2_name">PLAYER 'O'</p>
             </div>
         </div>
         <dialog id="myDialog">
             <form id="myForm">
+                <div class="title">Enter Player Details:-</div>
                 <div>
-                    <label for="player1">Player1 name(X):</label>
+                    <label for="player1">Player1 name (X):</label>
                     <input type="text" id="player1"  name="player1" required>
                 </div>
                 <div>
-                    </ <label for="player2">Player2 name(O):</label>
+                    </ <label for="player2">Player2 name (O):</label>
                     <input type="text" id="player2" name="player2" required>
                 </div>
                 <div>
                 <button class="cancel" type="reset">Cancel</button>
-                <button type="submit">Ok</button>
+                <button type="submit" class="submit_form">OK</button>
                 </div>
             </form>
         </dialog>

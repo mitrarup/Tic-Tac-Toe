@@ -95,6 +95,9 @@ const displayController = (() => {
             if (gameBoard.getcell(i)) {
 
                 cells[i].textContent = gameBoard.getcell(i);
+                if(cells[i].textContent == 'O'){
+                    cells[i].style.color="cyan";
+                }
             } else {
                 cells[i].textContent = "";
             }
@@ -119,13 +122,13 @@ const displayController = (() => {
             }
         } else {
             if (p1_win < player1.getWin()) {
-                screen.textContent = `Congrats! ${player1.name} ,you won son`;
+                screen.textContent = `GAME OVER-> ${player1.name} WON!`;
                 p1_win = player1.getWin();
             } else if (p2_win < player2.getWin()) {
-                screen.textContent = `Congrats! ${player2.name} ,you won son`;
+                screen.textContent = `GAME OVER-> ${player2.name} WON!`;
                 p2_win = player2.getWin();
             } else {
-                screen.textContent = `Damn! it's a Draw Guys:)`;
+                screen.textContent = `Damn! it's a TIE.`;
             }
         }
     }
